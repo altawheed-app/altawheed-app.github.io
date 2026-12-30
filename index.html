@@ -13,11 +13,29 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png" sizes="192x192">
-<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="app.css?v=19059e3ad3">
 </head>
 <body>
 <div id="root"></div>
 <noscript>لازم تشغّل الجافاسكريبت في سفاري عشان الأبلكيشن يشتغل.</noscript>
-<script src="app.js" defer></script>
+<script src="app.js?v=19059e3ad3" defer></script>
+<script>
+(function () {
+  try {
+    var KEY = 'app.version';
+    fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var seen = localStorage.getItem(KEY);
+        localStorage.setItem(KEY, data.v);
+        if (seen && seen !== data.v && !sessionStorage.getItem('app.reloaded')) {
+          sessionStorage.setItem('app.reloaded', '1');
+          location.reload();
+        }
+      })
+      .catch(function () {});
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
