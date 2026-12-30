@@ -654,3 +654,14 @@ a { color: var(--brand-cyan-deep); }
 .team-login-head h1 { color: var(--brand-navy); }
 .team-rep-name { color: var(--brand-navy); }
 .bs-badge { background: color-mix(in srgb, var(--brand-cyan) 14%, #ffffff); color: var(--brand-cyan-ink); }
+
+/* دور السوبر فايزر جنب الاسم */
+.team-role {
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--brand-cyan) 16%, #ffffff);
+  color: var(--brand-cyan-ink);
+}
