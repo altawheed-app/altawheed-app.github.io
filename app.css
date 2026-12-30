@@ -665,3 +665,9 @@ a { color: var(--brand-cyan-deep); }
   background: color-mix(in srgb, var(--brand-cyan) 16%, #ffffff);
   color: var(--brand-cyan-ink);
 }
+
+/* تأكيد الحضور */
+.k-callout.is-ok {
+  border-color: color-mix(in srgb, var(--brand-cyan) 45%, #ffffff);
+  background: color-mix(in srgb, var(--brand-cyan) 10%, #ffffff);
+}
