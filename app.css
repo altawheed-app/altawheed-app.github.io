@@ -1343,3 +1343,4 @@ a { color: var(--brand-cyan-deep); }
 .leaflet-container { font: inherit; }
 
 .bs-photo-thumb{width:46px;height:46px;border-radius:12px;object-fit:cover;border:1px solid rgba(15,122,90,.35);background:#e9efec;display:block}
+.bs-photo-link{display:block;flex:0 0 auto;text-decoration:none}
