@@ -1341,3 +1341,7 @@ a { color: var(--brand-cyan-deep); }
 .team-pin { background: transparent; border: 0; }
 .team-pin span { display: block; width: 22px; height: 22px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--brand-navy); border: 3px solid #ffffff; box-shadow: 0 2px 6px rgba(0,0,0,.35); }
 .leaflet-container { font: inherit; }
+
+.bs-photo-link{display:inline-flex;margin-inline-start:8px;vertical-align:middle;text-decoration:none}
+.bs-photo-thumb{width:42px;height:42px;border-radius:12px;object-fit:cover;border:1px solid rgba(15,122,90,.35);background:#e9efec;display:block}
+.bs-sale-name{display:inline-flex;align-items:center}
